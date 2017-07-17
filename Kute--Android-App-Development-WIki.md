@@ -2,7 +2,7 @@
 
 
 
-## # Google Summer of Code 2017 Development Phase
+## Google Summer of Code 2017 Development Phase
 
 ### * Phase 1(May 30 - June 26)
 

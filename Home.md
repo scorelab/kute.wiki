@@ -11,6 +11,5 @@ You can also make new friends on the app as well.
 
 * Guides
 1. [User Guide](https://github.com/scorelab/kute/wiki/User-Guide)
-2. [Developer Guide](yy)
+2. [Developer Guide](https://github.com/scorelab/kute/wiki/Developer-Guide)
 <p align="center"><img align="center" src="http://i.imgur.com/3SFtGmC.png"></p>
-

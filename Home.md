@@ -9,7 +9,9 @@ User can also add routes which he travels on daily basis and his facebook friend
 
 You can also make new friends on the app as well.
 
-
+* Guides
+1. [User Guide](xx)
+2. [Developer Guide](yy)
 <p align="center"><img align="center" src="http://i.imgur.com/3SFtGmC.png"></p>
 
 

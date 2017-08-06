@@ -1,5 +1,15 @@
 # Welcome to the kute wiki!
+## Kute For Private Vehicles ##
+----------
+A Feature for Kute app which enables private vehicle owners to pool their trips.
+
+A person going to a particular destination can start a trip and others travelling to places on the same route can pitch in.
+
+User can also add routes which he travels on daily basis and his facebook friends can view them and request seats on those trips
+
+You can also make new friends on the app as well.
 
 
+<p align="center"><img align="center" src="http://i.imgur.com/3SFtGmC.png"></p>
 
 

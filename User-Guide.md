@@ -21,3 +21,4 @@
 3. You can select the time (Tap where mentioned) and select the days of travel(Tap on the arrow beside days)
 
  <p align="center"><img align="center" src="http://imgur.com/Idi4gxm.png"></p>
+ <p align="center"><img align="center" src="http://imgur.com/WPgPBrT.png"></p>

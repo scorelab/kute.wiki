@@ -1,5 +1,15 @@
 # **User Guide** 
 --------
+
+## Introduction
+
+* A commute App for Sri Lanka which helps you:
+
+1. Get estimate arrival times for public vehicles.
+
+2. Pool your private vehicle drives..!
+
+
 ### **Following Guides to some basic features of the app**
 
 * **Starting a trip or Finding A ride**

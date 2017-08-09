@@ -4,8 +4,17 @@
 A Feature for Kute app which enables private vehicle owners to pool their trips.
 
 A person going to a particular destination can start a trip and others travelling to places on the same route can pitch in.
-
+`
 User can also add routes which he travels on daily basis and his facebook friends can view them and request seats on those trips
+
+## **Why Kute ?**
+
+* We eliminate the issue of travelling with complete strangers as we match you only with people on their friendlist.
+
+* Split your daily fuel consumptions.
+
+* We reduce multiple trips on the same route in turn saving on excessive burning of fuels contributing to **greener environment**
+
 
 You can also make new friends on the app as well.
 

@@ -11,6 +11,15 @@
 
 
 ### **Following Guides to some basic features of the app**
+* **Getting Started**
+
+After logging in via facebook you will see an intro dialog which asks you to enter your basic details like contact and vehicle name
+
+<p align="center"><img align="center" src="http://imgur.com/AZtPREK.png"></p>
+
+<p align="center"><img align="center" src="http://imgur.com/Qxse6tq.png"></p>
+
+<p align="center"><img align="center" src="http://imgur.com/Zt1CkGz.png"></p>
 
 * **Starting a trip or Finding A ride**
 

@@ -1,4 +1,6 @@
 # **User Guide** 
+* Our UX(User Experience is such that you wont need one,This is just to explain user stories to a new Developer)
+
 --------
 
 ## Introduction
@@ -41,3 +43,21 @@ After logging in via facebook you will see an intro dialog which asks you to ent
 
  <p align="center"><img align="center" src="http://imgur.com/Idi4gxm.png"></p>
  <p align="center"><img align="center" src="http://imgur.com/WPgPBrT.png"></p>
+
+* **Starting a new trip **
+1. You can start a new trip as a host by two ways
+
+a. Click on the fab on the home tab and select the **"Start A ride"** Option
+
+ <p align="center"><img align="center" src="http://imgur.com/ZBSUCgt.png"></p>
+
+* Next Fill in the details regarding your start and end point 
+
+ <p align="center"><img align="center" src="http://imgur.com/9s9EYWx.png"></p>
+
+* Next tell us how many seats you have on offer for us
+ <p align="center"><img align="center" src="http://imgur.com/RO5phNU.png"></p>
+
+b.** Start a trip from My routes Tab **
+
+

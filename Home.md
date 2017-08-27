@@ -20,5 +20,6 @@ You can also make new friends on the app as well.
 * Guides
 1. [User Guide](https://github.com/scorelab/kute/wiki/User-Guide)
 2. [Developer Guide](https://github.com/scorelab/kute/wiki/Developer-Guide)
-3. [Kute Route Matching Algorithm](https://github.com/scorelab/kute/wiki/Kute-Matching-Algorithm)
+3. [Google Summer of Code 2017 Development Phase](https://github.com/scorelab/kute/wiki/GSoC2017)
+4. [Kute Route Matching Algorithm](https://github.com/scorelab/kute/wiki/Kute-Matching-Algorithm)
 <p align="center"><img align="center" src="http://imgur.com/ZBSUCgt.png"></p>

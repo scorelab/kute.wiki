@@ -60,4 +60,16 @@ a. Click on the fab on the home tab and select the **"Start A ride"** Option
 
 b. **Start a trip from My routes Tab**
 
+* **Editing your own profile** 
+
+1. Click on the Profile option in the navigation Drawer 
+<p align="center"><img align="center" src="http://imgur.com/QZH2gXr.png"></p>
+
+2. Enter the edit mode by clicking on the Edit icon(upper right corner)
+<p align="center"><img align="center" src="http://imgur.com/cXKjX3s.png"></p>
+
+3. Change profile picture by tapping on your current picture and then selecting from options available 
+
+ <p align="center"><img align="center" src="http://imgur.com/20LvOKr.png"></p>
+ <p align="center"><img align="center" src="http://imgur.com/80CQUGK"></p>
 

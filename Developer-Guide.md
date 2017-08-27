@@ -10,7 +10,7 @@ Follow the below steps and you are all set to contribute..!!
 
 1. Firebase Cloud Messaging for notification workflow
 
-2.We have used Google Places API in order to generate places suggestion along with their co-ordinates when users registers for trips and rides
+2. We have used Google Places API in order to generate places suggestion along with their co-ordinates when users registers for trips and rides
 
 3. Google Maps API for the selection of places 
 

@@ -15,7 +15,6 @@ User can also add routes which he travels on daily basis and his facebook friend
 * We reduce multiple trips on the same route in turn saving on excessive burning of fuels contributing to **greener environment**
 
 
-You can also make new friends on the app as well.
 
 * Guides
 1. [User Guide](https://github.com/scorelab/kute/wiki/User-Guide)

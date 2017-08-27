@@ -13,7 +13,7 @@
 
 * We compare these paths by breaking their respective route polylines **into set of co-ordinates or route steps** and then compare the respective points keeping a small offset.
 
-* The Decision whether the two routes are compatible is taken by comparing the first matched co-ordinate with the first co-ordinate the Rider's Trip,if its less than 500m that is the rider has to travel a maximum of 500m to reach out to the host we declare it as a match
+* The Decision whether the two routes are compatible is taken by **comparing the first matched co-ordinate with the first co-ordinate the Rider's Trip,if its less than 500m that is the rider has to travel a maximum of 500m to reach out to the host we declare it as a match**
 
 * The Algorithm Currently runs in O(MxN) run time(Where M and N are the number of  co-ordinate pairs in the step set of the route) and we seek to improve on that
 

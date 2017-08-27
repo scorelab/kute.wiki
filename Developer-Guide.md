@@ -90,3 +90,13 @@ DocumentRoot /kute/RouteMatcher
     WSGIProcessGroup MicroService
     WSGIScriptAlias / /kute/RouteMatcher/RouteMatcher/wsgi.py
 </VirtualHost>
+
+* Run "Sudo apachectl restart" and you are set 
+
+
+* For any more understanding troubleshooting follow these links:
+1. [Setup Django on server](https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-apache-and-mod_wsgi-on-ubuntu-14-04)
+
+2. [Django and Celery Setup](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/)
+
+3. [Supervisor to keep celery workers running](https://thomassileo.name/blog/2012/08/20/how-to-keep-celery-running-with-supervisor/)

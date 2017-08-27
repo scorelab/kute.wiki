@@ -37,3 +37,56 @@ Follow the below steps and you are all set to contribute..!!
 ***
 
 * ## **Guide For Kute Server Backend**
+
+* **After deploying a ubuntu 16.0.4 based server follow the following instructions to setup the backend:**
+
+1. Clone the backend on server 
+
+2. Install the following dependencies from the ubuntu store (sudo apt-get install)
+
+* sudo apt-get install rabbitmq-server
+
+* sudo apt-get install celery
+
+* apt-get install supervisor
+
+3. Get into the cloned directory and then execute "pip install -r requirements.txt"
+
+4. Navigate to /etc/supervisor/conf.d/ and then save the following script as Micro-Service.conf
+
+[program:MicroService-celery]
+command= python /kute/RouteMatcher/manage.py celeryd --loglevel=INFO
+environment=PYTHONPATH=/kute/RouteMatcher
+directory=/kute/RouteMatcher
+user=www-data
+numprocs=1
+stdout_logfile=/var/log/celeryd/MicroService.log
+stderr_logfile=/var/log/celeryd/MicroService.log
+autostart=true
+autorestart=true
+startsecs=10
+stopwaitsecs = 600
+priority=998
+
+5. Now setting up the ports.conf and sites-enabled of apache web server 
+
+* Add "Listen 88" in the first uncommented line of ports.conf in /etc/apache2/
+
+* Add the Following lines to sites-enabled/000-default.conf in /etc/apache2/
+<VirtualHost *:88>
+DocumentRoot /kute/RouteMatcher
+        <Directory /kute/RouteMatcher>
+        Require all granted
+    </Directory>
+
+    <Directory  /kute/RouteMatcher/RouteMatcher>
+         WSGIApplicationGroup %{GLOBAL}
+        <Files wsgi.py>
+            Require all granted
+        </Files>
+    </Directory>
+    WSGIApplicationGroup %{GLOBAL}
+    WSGIDaemonProcess MicroService  python-home=/kute/RouteMatcher/env python-path=/kute/RouteMatcher
+    WSGIProcessGroup MicroService
+    WSGIScriptAlias / /kute/RouteMatcher/RouteMatcher/wsgi.py
+</VirtualHost>

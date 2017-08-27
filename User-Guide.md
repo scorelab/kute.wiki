@@ -71,5 +71,6 @@ b. **Start a trip from My routes Tab**
 3. Change profile picture by tapping on your current picture and then selecting from options available 
 
  <p align="center"><img align="center" src="http://imgur.com/20LvOKr.png"></p>
- <p align="center"><img align="center" src="http://imgur.com/80CQUGK"></p>
+
+ <p align="center"><img align="center" src="http://imgur.com/80CQUGK.png"></p>
 

@@ -44,7 +44,7 @@ After logging in via facebook you will see an intro dialog which asks you to ent
  <p align="center"><img align="center" src="http://imgur.com/Idi4gxm.png"></p>
  <p align="center"><img align="center" src="http://imgur.com/WPgPBrT.png"></p>
 
-* **Starting a new trip **
+* **Starting a new trip**
 1. You can start a new trip as a host by two ways
 
 a. Click on the fab on the home tab and select the **"Start A ride"** Option
@@ -58,6 +58,6 @@ a. Click on the fab on the home tab and select the **"Start A ride"** Option
 * Next tell us how many seats you have on offer for us
  <p align="center"><img align="center" src="http://imgur.com/RO5phNU.png"></p>
 
-b.** Start a trip from My routes Tab **
+b. **Start a trip from My routes Tab**
 
 
